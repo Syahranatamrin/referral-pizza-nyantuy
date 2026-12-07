@@ -16,7 +16,7 @@ Catatan: tiap refresh menjalankan workflow 1x, jadi pakai tombol Refresh / auto 
 ## 3. Import workflow aksi
 1. n8n → Workflows → ⋯ → **Import from File** → pilih `n8n-referral-action.json`.
 2. Di 4 node Google Sheets (Ambil Rows, Update Qty Klaim, Update Status Kirim, Update Klaim Free): pilih **credential** Google, **spreadsheet** & **sheet** yang sama dengan db-referral.
-3. Save → **Active**. URL-nya: `https://n8n.srv1123014.hstgr.cloud/webhook/referral-action`.
+3. Save → **Active**. URL-nya: `https://n8n.srv2245355.hstgr.cloud/webhook/referral-action`.
 4. Di web app → Pengaturan → klik **Tes koneksi aksi** (harus muncul ✅).
 
 ## 4. Aturan reward
